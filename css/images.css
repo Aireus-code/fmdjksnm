@@ -1,0 +1,28 @@
+main {
+    margin-top: 80px;
+    margin-left: 50px;
+    margin-right: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+main a img {
+    width: 400px;
+    height: 625px;
+    user-select: none;
+    scale: 1;
+    transition: scale 1s;
+}
+
+main a img:hover {
+    scale: 1.25;
+}
+
+.book {
+    opacity: 100%;
+    transition: opacity 1s;
+}
+
+.book.nothovered {
+    opacity: 0%;
+}
